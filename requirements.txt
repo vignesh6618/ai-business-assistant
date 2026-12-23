@@ -12,3 +12,4 @@ pypdf
 rank-bm25
 python-dotenv
 pandas
+numpy>=2.0.0
